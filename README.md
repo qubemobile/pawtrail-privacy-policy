@@ -9,6 +9,18 @@ This address is used in three places, so keep it stable:
 
 The site is plain HTML (`.nojekyll` turns off Jekyll).
 
+## Game info
+
+| | Live on Google Play | On development |
+|---|---|---|
+| Version | 1.0.6 (10006) | 1.0.6 (10006) |
+| Levels | 100 | 100 |
+| Journey Maps | 10 | 10 |
+
+For reference only; the game doesn't read this table. "On development" is updated after each push to the game's
+`development` branch, "Live on Google Play" once a version is out for everyone. The steps are in the game repo's
+`CLAUDE.md`.
+
 ## update.json
 
 The game (1.0.7 and later) reads https://qubemobile.github.io/pawtrail-privacy-policy/update.json at launch:
