@@ -13,9 +13,9 @@ The site is plain HTML (`.nojekyll` turns off Jekyll).
 
 | | Live on Google Play | On development |
 |---|---|---|
-| Version | 1.0.7 (10007) | 1.0.7 (10007) |
-| Levels | 100 | 100 |
-| Journey Maps | 10 | 10 |
+| Version | 1.0.7 (10007) | 1.0.8 (10008) |
+| Levels | 100 | 300 |
+| Journey Maps | 10 | 30 |
 
 For reference only; the game doesn't read this table. "On development" is updated after each push to the game's
 `development` branch, "Live on Google Play" once a version is out for everyone. The steps are in the game repo's
