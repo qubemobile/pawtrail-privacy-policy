@@ -13,7 +13,7 @@ The site is plain HTML (`.nojekyll` turns off Jekyll).
 
 | | Live on Google Play | On development |
 |---|---|---|
-| Version | 1.0.6 (10006) | 1.0.6 (10006) |
+| Version | 1.0.6 (10006) | 1.0.7 (10007) |
 | Levels | 100 | 100 |
 | Journey Maps | 10 | 10 |
 
